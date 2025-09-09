@@ -1,3 +1,5 @@
-print("hallo Vater")
-
-print("das ist mein erstes Programm")
+name = input("Wie lautet dein name?")
+print(f"Hallo {name}! Schön dass du da bist.")
+zahl1 = int(input("Gib eine Zahl ein:"))
+zahl2 = int(input("Gib eine zweite Zahl ein:"))
+print(f"Die Summe lautet von {zahl1 + zahl2} ergiebt:")
