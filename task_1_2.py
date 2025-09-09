@@ -1,0 +1,1 @@
+print("^hier kommt Aufgabe 2 hin")
